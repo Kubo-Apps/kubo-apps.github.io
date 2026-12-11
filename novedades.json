@@ -1,15 +1,6 @@
 {
   "go": [
     {
-      "version": 82,
-      "nombre": "4.1",
-      "fecha": "2026-09-28",
-      "novedades": [
-        "Un ciclo de venta con varios vendedores se ve como un solo cierre, con cada turno dentro",
-        "El reporte del cierre muestra solo los productos que se movieron"
-      ]
-    },
-    {
       "version": 83,
       "nombre": "4.1",
       "fecha": "2026-09-28",
@@ -197,6 +188,14 @@
         "«Ya tienes este producto» enseña solo las compras de ese producto",
         "Al editar una compra, sigue en su producto",
         "Comprar sin efectivo suficiente se registra una sola vez"
+      ]
+    },
+    {
+      "version": 102,
+      "nombre": "4.4.0",
+      "fecha": "2026-12-11",
+      "novedades": [
+        "Ahora se actualiza sola, sin Google Play"
       ]
     }
   ],
