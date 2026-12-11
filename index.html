@@ -107,6 +107,7 @@
 <nav>
   <div class="wrap">
     <span class="marca">Kubo</span>
+    <a href="#descargar">Descargar</a>
     <a href="#apps">Las apps</a>
     <a href="#como">Cómo funciona</a>
     <a href="#pantallas">Pantallas</a>
@@ -131,6 +132,35 @@
     cuentas de usuario ni servidores donde guardarlos.
   </p>
 </header>
+
+<section id="descargar" class="wrap">
+  <h2>Descargar</h2>
+  <p class="sub">
+    Se descargan una sola vez desde aquí. Después cada app avisa cuando hay una versión nueva y se
+    actualiza sola, sin volver a esta página.
+  </p>
+  <div class="rejilla">
+    <div class="card">
+      <h3>KuboGo</h3>
+      <p><a href="descargar/kubo-go.apk" download>Descargar KuboGo</a> <span class="nota" id="version-go"></span></p>
+    </div>
+    <div class="card">
+      <h3>KuboSales</h3>
+      <p><a href="descargar/kubo-sales.apk" download>Descargar KuboSales</a> <span class="nota" id="version-sales"></span></p>
+    </div>
+  </div>
+  <p class="nota" style="margin-top:16px">
+    Al abrir el archivo, Android pide permiso para instalar apps desde el navegador: es normal, porque
+    no vienen de Google Play. Si ya tenías la app de Google Play, haz primero un respaldo desde la app,
+    desinstálala, instala esta y restaura el respaldo: las dos no pueden estar a la vez.
+  </p>
+  <script>
+    fetch('descargar/versiones.json').then(r => r.ok ? r.json() : null).then(v => {
+      if (!v) return;
+      for (const app of ['go', 'sales']) if (v[app]) document.getElementById('version-' + app).textContent = 'versión ' + v[app];
+    }).catch(() => {});
+  </script>
+</section>
 
 <section id="apps" class="wrap">
   <h2>Dos apps, cada una para lo suyo</h2>
@@ -238,7 +268,7 @@
 
 <section class="wrap">
   <h2>Permisos que piden</h2>
-  <p class="sub">Solo estos dos, y cada uno para algo que se ve en pantalla.</p>
+  <p class="sub">Solo estos, y cada uno para algo que se ve en pantalla.</p>
   <div class="rejilla">
     <div class="card">
       <h3>Cámara</h3>
@@ -247,6 +277,10 @@
     <div class="card">
       <h3>Bluetooth</h3>
       <p>Para imprimir el ticket en una impresora térmica y para pasar archivos entre dos teléfonos.</p>
+    </div>
+    <div class="card">
+      <h3>Instalar actualizaciones</h3>
+      <p>Para instalar la versión nueva sin pasar por ninguna tienda. Solo se actualiza a sí misma.</p>
     </div>
   </div>
   <p class="nota" style="margin-top:16px">
