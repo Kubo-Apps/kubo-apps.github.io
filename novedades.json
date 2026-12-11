@@ -201,17 +201,6 @@
   ],
   "sales": [
     {
-      "version": 77,
-      "nombre": "4.1",
-      "fecha": "2026-09-27",
-      "novedades": [
-        "Las reglas pasan con el turno al siguiente vendedor.",
-        "Cuando el dueño cambia algo de tu turno, te lo enseña para que lo aceptes.",
-        "Al cerrar ves cómo fue tu turno.",
-        "Al abrir el turno ves cuántos productos recibes; el detalle está en Inventario."
-      ]
-    },
-    {
       "version": 78,
       "nombre": "4.1",
       "fecha": "2026-09-27",
@@ -395,6 +384,14 @@
       "fecha": "2026-11-26",
       "novedades": [
         "Al cobrar se puede aplicar el recargo o impuesto que pone el dueño en Comisiones"
+      ]
+    },
+    {
+      "version": 97,
+      "nombre": "4.4.1",
+      "fecha": "2026-12-11",
+      "novedades": [
+        "Ahora se actualiza sola, sin Google Play"
       ]
     }
   ]
