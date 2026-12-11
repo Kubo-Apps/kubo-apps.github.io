@@ -1,6 +1,6 @@
-# La web de Kubo (kuboapps.github.io) con la primera descarga de cada app.
+# La web de Kubo (kubo-apps.github.io) con la primera descarga de cada app.
 #
-# Las apps viven en ghcr.io/kuboapps/kubo-go y kubo-sales (etiqueta `estable`), y se actualizan solas
+# Las apps viven en ghcr.io/kubo-apps/kubo-go y kubo-sales (etiqueta `estable`), y se actualizan solas
 # desde ahí. ghcr no se puede descargar desde el navegador (pide token y no admite CORS), así que esta
 # web copia el APK `estable` a descargar/ para la primera instalación. Sin token: los paquetes son
 # públicos. Se reconstruye con cada push, cada hora y a mano.
@@ -45,7 +45,7 @@ jobs:
           echo '{' > sitio/descargar/versiones.json
           coma=''
           for app in go sales; do
-            imagen="ghcr.io/kuboapps/kubo-$app:estable"
+            imagen="ghcr.io/kubo-apps/kubo-$app:estable"
             if oras pull "$imagen" -o "tmp-$app"; then
               mv "tmp-$app/kubo-$app.apk" "sitio/descargar/kubo-$app.apk"
               version=$(oras manifest fetch "$imagen" | jq -r '.annotations["org.opencontainers.image.version"] // ""')
