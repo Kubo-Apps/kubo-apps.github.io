@@ -1,14 +1,6 @@
 {
   "go": [
     {
-      "version": 83,
-      "nombre": "4.1",
-      "fecha": "2026-09-28",
-      "novedades": [
-        "Las jornadas se ven por día y hora, con lo vendido y los tickets de cada turno dentro"
-      ]
-    },
-    {
       "version": 84,
       "nombre": "4.1",
       "fecha": "2026-09-28",
@@ -196,6 +188,15 @@
       "fecha": "2026-12-11",
       "novedades": [
         "Ahora se actualiza sola, sin Google Play"
+      ]
+    },
+    {
+      "version": 103,
+      "nombre": "4.4.0",
+      "fecha": "2026-12-11",
+      "novedades": [
+        "Los respaldos de la versión anterior se restauran completos, con sus códigos y presentaciones",
+        "Letra nueva, más clara, con las cifras alineadas"
       ]
     }
   ],
