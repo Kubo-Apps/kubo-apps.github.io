@@ -58,6 +58,21 @@ jobs:
           done
           echo '}' >> sitio/descargar/versiones.json
 
+      - name: La beta, en /beta (sin enlace desde la portada)
+        run: |
+          # Las apps beta (otra app, sufijo `.beta`) se publican desde `main` con la etiqueta `beta`. Ver ghcr.yml de cada app.
+          mkdir -p sitio/beta
+          cp beta/index.html sitio/beta/
+          for app in go sales; do
+            imagen="ghcr.io/kubo-apps/kubo-$app:beta"
+            if oras pull "$imagen" -o "tmp-beta-$app"; then
+              mv "tmp-beta-$app/kubo-$app.apk" "sitio/beta/kubo-$app-beta.apk"
+              echo "kubo-$app beta $(oras manifest fetch "$imagen" | jq -r '.annotations["app.kubo.version-code"] // ""')" >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "::warning::Aún no hay beta de kubo-$app"
+            fi
+          done
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sitio
