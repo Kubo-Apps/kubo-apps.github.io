@@ -1,15 +1,6 @@
 {
   "go": [
     {
-      "version": 84,
-      "nombre": "4.1",
-      "fecha": "2026-09-28",
-      "novedades": [
-        "Al abrir una jornada eliges quién la abre: tú o uno de tus vendedores",
-        "Los botones de acción se ven en línea también en pantallas estrechas"
-      ]
-    },
-    {
       "version": 85,
       "nombre": "4.1",
       "fecha": "2026-09-28",
@@ -197,6 +188,18 @@
       "novedades": [
         "Los respaldos de la versión anterior se restauran completos, con sus códigos y presentaciones",
         "Letra nueva, más clara, con las cifras alineadas"
+      ]
+    },
+    {
+      "version": 104,
+      "nombre": "4.4.0",
+      "fecha": "2026-12-21",
+      "novedades": [
+        "Conteo inicial y final del turno",
+        "Tasa automática de elToque",
+        "Deja el negocio en manos de un administrador y recupera el mando cuando quieras",
+        "Cierre del ciclo de presupuesto con el dueño",
+        "Barra de progreso al actualizar"
       ]
     }
   ],
