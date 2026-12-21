@@ -73,6 +73,9 @@ jobs:
             fi
           done
 
+      - name: La consola, en /console (sin enlace desde la portada)
+        run: cp -r console sitio/
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sitio
