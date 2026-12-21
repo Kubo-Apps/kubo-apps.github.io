@@ -205,15 +205,6 @@
   ],
   "sales": [
     {
-      "version": 79,
-      "nombre": "4.1",
-      "fecha": "2026-09-28",
-      "novedades": [
-        "La app abre más rápido",
-        "Más protección para que tus datos no se pierdan"
-      ]
-    },
-    {
       "version": 80,
       "nombre": "4.1",
       "fecha": "2026-09-29",
@@ -393,6 +384,17 @@
       "novedades": [
         "Respaldo en Ajustes: guarda el negocio y las órdenes abiertas",
         "Letra nueva, más clara, con las cifras alineadas"
+      ]
+    },
+    {
+      "version": 99,
+      "nombre": "4.4.1",
+      "fecha": "2026-12-21",
+      "novedades": [
+        "Conteo al empezar y al cerrar el turno",
+        "Cobrar en otra moneda con la tasa de elToque",
+        "Cerrar una orden ya no abre otra; solo el + abre una nueva",
+        "Barra de progreso al actualizar"
       ]
     }
   ]
