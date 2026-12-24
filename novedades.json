@@ -1,14 +1,6 @@
 {
   "go": [
     {
-      "version": 85,
-      "nombre": "4.1",
-      "fecha": "2026-09-28",
-      "novedades": [
-        "Más seguridad al pasar el turno entre tu mostrador y tus vendedores"
-      ]
-    },
-    {
       "version": 86,
       "nombre": "4.1",
       "fecha": "2026-09-29",
@@ -201,22 +193,22 @@
         "Cierre del ciclo de presupuesto con el dueño",
         "Barra de progreso al actualizar"
       ]
+    },
+    {
+      "version": 105,
+      "nombre": "4.4.0",
+      "fecha": "2026-12-24",
+      "novedades": [
+        "Reporte del turno más claro: el total, dónde está el dinero, lo que te entregaron y lo que se vendió",
+        "Tasa a mano o de elToque: exacta, por encima o por debajo, con un botón para actualizarla",
+        "Corrige o elimina un gasto o un cambio de moneda mal apuntado",
+        "Sacar dinero en dólares ya no deja el capital en negativo",
+        "Tu administrador puede llevar todo el negocio; solo tú metes dinero o sacas ganancia",
+        "Envía por Bluetooth y ponle contraseña a tu respaldo, si quieres"
+      ]
     }
   ],
   "sales": [
-    {
-      "version": 80,
-      "nombre": "4.1",
-      "fecha": "2026-09-29",
-      "novedades": [
-        "Tu mostrador dice quién tiene la jornada en vez de ofrecer abrirla",
-        "El turno que te pasa el mostrador del dueño se abre sin pedir nada",
-        "Si quitas KuboGo del teléfono, tu mostrador guarda lo pendiente hasta entregarlo",
-        "Abrir un archivo ya no deja la pantalla congelada",
-        "Al publicar por WhatsApp ya no desaparecen las opciones del mensaje",
-        "Los botones de acción se ven en línea también en pantallas estrechas"
-      ]
-    },
     {
       "version": 81,
       "nombre": "4.1",
@@ -395,6 +387,17 @@
         "Cobrar en otra moneda con la tasa de elToque",
         "Cerrar una orden ya no abre otra; solo el + abre una nueva",
         "Barra de progreso al actualizar"
+      ]
+    },
+    {
+      "version": 100,
+      "nombre": "4.4.1",
+      "fecha": "2026-12-24",
+      "novedades": [
+        "Reporte del turno cerrado más claro: el dinero, lo que entregaste y lo que vendiste",
+        "Pasa el turno por Bluetooth",
+        "Corrige un gasto o un cambio de moneda mal apuntado",
+        "Al volver a encender la caja, tus dependientes la encuentran sin escanear el código otra vez"
       ]
     }
   ]
